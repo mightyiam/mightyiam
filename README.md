@@ -8,7 +8,7 @@
 - understand and ✅ your actual problems
 - structure your Nix code to fit _your_ 🧠 model
 - learn Rust 🦀 and software development fundamentals 🧑‍💻
-- watch 📼 of sessions to maximize learning
+- get full recordings 📼 of your sessions to maximize gains
 - bonus session 🪎 for every 5 sessions you let me make [public](https://youtube.com/playlist?list=PLCjuFXZ0N7pOBc_5riDm_N-q7lX3h2chX&si=X3x2eJeo0Xz5R-be)
 
 Wherever you're at with your skillset—that's where I'll meet you.
