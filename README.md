@@ -25,6 +25,7 @@ Do you want a personal infra repo that _makes sense_ 🤯 to you?
 Do you need declarative and modular 🍚?
 Have to fix a 🪳 urgently?
 Not doing much with your life?
+Doing a lot and have no time to get it wrong?
 Book your first session above ☝
 
 ## The Full Time Nix podcast 📻
